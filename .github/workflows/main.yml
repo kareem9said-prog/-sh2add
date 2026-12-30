@@ -1,4 +1,4 @@
-name: Build Shâad Calisthenics APK
+name: Build Shâad Calisthenics v2.1 APK
 
 on:
   push:
@@ -47,6 +47,6 @@ jobs:
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Shaad-Calisthenics-v2-APK
+          name: Shaad-Calisthenics-v2.1-APK
           path: "**/app/build/outputs/apk/debug/*.apk"
           if-no-files-found: error
